@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Pawan Paswan | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0b0f14;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  backdrop-filter:blur(10px);
+  background:rgba(0,0,0,0.4);
+  z-index:1000;
+}
+
+nav h2{
+  background:linear-gradient(45deg,#00f5ff,#7b61ff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+nav ul{
+  display:flex;
+  gap:35px;
+  list-style:none;
+}
+
+nav a{
+  text-decoration:none;
+  color:#ccc;
+  font-size:14px;
+  transition:.3s;
+}
+
+nav a:hover{
+  color:#00f5ff;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 10%;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero h1{
+  font-size:60px;
+  font-weight:700;
+}
+
+.hero span{
+  background:linear-gradient(45deg,#00f5ff,#7b61ff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  margin-top:20px;
+  color:#aaa;
+  max-width:600px;
+}
+
+.btn{
+  margin-top:30px;
+  padding:12px 28px;
+  background:linear-gradient(45deg,#00f5ff,#7b61ff);
+  border:none;
+  border-radius:30px;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* ================= 3D BLOBS ================= */
+
+.blob{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(60px);
+  opacity:.7;
+}
+
+.blob1{
+  width:400px;height:400px;
+  background:#00f5ff;
+  top:10%;
+  left:-100px;
+}
+
+.blob2{
+  width:350px;height:350px;
+  background:#7b61ff;
+  bottom:10%;
+  right:-100px;
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+  padding:120px 10%;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+  text-align:center;
+  max-width:900px;
+  margin:auto;
+}
+
+/* ================= SKILLS ================= */
+
+.skills-grid{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(20px);
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  transition:.4s;
+  transform-style:preserve-3d;
+}
+
+.card:hover{
+  transform:translateY(-10px) rotateX(6deg);
+}
+
+/* ================= PROJECTS ================= */
+
+.projects-grid{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.project{
+  padding:30px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(20px);
+  transition:.4s;
+}
+
+.project:hover{
+  transform:scale(1.05);
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+  text-align:center;
+}
+
+input, textarea{
+  width:100%;
+  margin:10px 0;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  background:#111;
+  color:white;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#888;
+}
+
+/* ================= ANIMATION ================= */
+
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:none;
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>PP.</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+
+  <div>
+    <h1>Hello, I'm <span>Pawan Paswan</span></h1>
+    <p>Full Stack Developer crafting modern web apps with clean UI, performance & 3D interactive design.</p>
+    <button class="btn">Hire Me</button>
+  </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="about fade">
+  <h2>About Me</h2>
+  <p>
+    Passionate developer with experience in React, Java, Spring Boot, Python and modern UI/UX.
+    I build scalable, high-performance and visually stunning web applications.
+  </p>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="fade">
+  <h2 style="text-align:center;">Skills</h2>
+
+  <div class="skills-grid">
+    <div class="card">HTML / CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">React</div>
+    <div class="card">Spring Boot</div>
+    <div class="card">Python</div>
+    <div class="card">MongoDB</div>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="fade">
+  <h2 style="text-align:center;">Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project">Expense Tracker App</div>
+    <div class="project">Task Management System</div>
+    <div class="project">Portfolio Website</div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact fade">
+  <h2>Contact Me</h2>
+  <input placeholder="Your Name">
+  <input placeholder="Email">
+  <textarea rows="4" placeholder="Message"></textarea>
+  <button class="btn">Send Message</button>
+</section>
+
+
+<footer>
+  © 2026 Pawan Paswan
+</footer>
+
+
+<script>
+/* scroll reveal */
+const fades=document.querySelectorAll(".fade");
+
+window.addEventListener("scroll",()=>{
+  fades.forEach(el=>{
+    const top=el.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){
+      el.classList.add("show");
+    }
+  });
+});
+
+/* mouse 3D parallax */
+document.addEventListener("mousemove",(e)=>{
+  const x=(e.clientX/window.innerWidth-.5)*30;
+  const y=(e.clientY/window.innerHeight-.5)*30;
+
+  document.querySelectorAll(".card,.project").forEach(el=>{
+    el.style.transform=`rotateX(${ -y }deg) rotateY(${ x }deg)`;
+  });
+});
+</script>
+
+</body>
+</html>
